@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="logo-icon">GIKI</div>
+                <h1>University RAG System</h1>
+            </div>
+            <p>Course Advisory Intelligence System</p>
+        </header>
+
+        <main>
+            <div id="chat-container" class="chat-container">
+                <div class="message system">
+                    <div class="avatar">🤖</div>
+                    <div class="text">Welcome! I am your AI University Advisory Agent. How can I assist you with
+                        courses, policies, or faculty information today?</div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <div class="loader-container" id="loader">
+                    <div class="loader"></div>
+                    <span id="loader-text">Processing Query...</span>
+                </div>
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Ask about courses, prerequisites, fees..."
+                        autocomplete="off">
+                    <button id="send-btn">
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path fill="currentColor" d="M2,21L23,12L2,3V10L17,12L2,14V21Z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="status-dots">
+                <span class="dot active"></span>
+                <span>Self-RAG Pipeline</span>
+            </div>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
